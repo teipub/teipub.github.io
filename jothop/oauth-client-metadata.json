@@ -1,0 +1,10 @@
+{
+  "client_id": "https://teipub.github.io/jothop/oauth-client-metadata.json",
+  "client_name": "JotHop",
+  "client_uri": "https://teipub.github.io/jothop/",
+  "redirect_uris": ["https://teipub.github.io/jothop/oauth/todoist"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "task:add data:read_write"
+}
