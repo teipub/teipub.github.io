@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.teipub.jothop",
+      "sha256_cert_fingerprints": [
+        "B2:74:39:10:E0:07:B2:D8:97:00:59:D2:93:35:CB:2A:42:DC:23:F0:BA:46:E0:64:00:1A:03:D3:38:BF:6E:C6",
+        "71:B7:56:0F:8A:0F:38:0C:E0:76:71:B4:EC:C9:47:D7:C8:CB:04:4D:39:0D:11:9C:2F:25:B4:11:E9:9E:7A:20"
+      ]
+    }
+  }
+]
